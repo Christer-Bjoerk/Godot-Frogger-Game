@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkkcfblg6npcr"]
+
+[ext_resource type="Texture2D" uid="uid://b8fq8sgkmu4dx" path="res://graphics/objects/green car.png" id="1_q6fgf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0psjf"]
+size = Vector2(11, 22)
+
+[node name="Static Green Car" type="StaticBody2D"]
+collision_mask = 0
+
+[node name="sgc" type="Sprite2D" parent="."]
+scale = Vector2(1, 1.322)
+texture = ExtResource("1_q6fgf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0psjf")

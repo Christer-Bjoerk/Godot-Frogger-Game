@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkdrjgljrioou"]
+
+[ext_resource type="Texture2D" uid="uid://73gfa8tjrcik" path="res://graphics/objects/house3.png" id="1_nr5hv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0psjf"]
+size = Vector2(41, 43)
+
+[node name="House3" type="StaticBody2D"]
+collision_mask = 0
+
+[node name="house3" type="Sprite2D" parent="."]
+scale = Vector2(1, 1.322)
+texture = ExtResource("1_nr5hv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 15.5)
+shape = SubResource("RectangleShape2D_0psjf")

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://duvv86f52xvmr"]
+
+[ext_resource type="Texture2D" uid="uid://boj6kq1t4mduj" path="res://graphics/objects/tree potted.png" id="1_83b7g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0psjf"]
+size = Vector2(8, 33)
+
+[node name="Tree3" type="StaticBody2D"]
+collision_mask = 0
+
+[node name="tree3" type="Sprite2D" parent="."]
+scale = Vector2(1, 1.322)
+texture = ExtResource("1_83b7g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0psjf")
